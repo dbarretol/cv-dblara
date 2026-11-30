@@ -77,8 +77,8 @@ and `/`). Canonical URLs, sitemap, robots.txt, structured data and the PDF link 
 
 The site used to live at `https://dbarretol.github.io/cv-dblara/`. The same workflow publishes there a small page
 (`scripts/build-redirect.mjs`) that sends visitors and search engines to the new address. Any other path, including
-the old PDF link, gets the same redirect with HTTP 404, so search engines drop it. The page keeps the Search Console
-verification tag of the old address. It is deployed only after the Cloudflare deployment succeeds
+the old PDF link, gets the same redirect with HTTP 404, so search engines drop it. An HTML file keeps the old address
+verified in Search Console. It is deployed only after the Cloudflare deployment succeeds
 (**Pages → Source** must stay on **GitHub Actions**). Keep it in place: old links depend on it.
 
 ## Previous version
